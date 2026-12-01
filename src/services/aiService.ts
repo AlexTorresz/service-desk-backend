@@ -28,7 +28,7 @@ Regras:
 - resumo: escreva um resumo técnico objetivo de no máximo 15 palavras para o atendente.`;
 
     const response = await ai.models.generateContent({
-      model: 'gemini-2.5-flash',
+      model: 'gemini-3.8-flash',
       contents: prompt,
       config: {
         responseMimeType: 'application/json',
