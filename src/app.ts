@@ -9,6 +9,7 @@ dotenv.config();
 
 const app = express();
 
+app.set('trust proxy', 1);
 // 1. Cabeçalhos de Segurança HTTP (Prevenção XSS, Clickjacking, Sniffing)
 app.use(
   helmet({
